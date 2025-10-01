@@ -88,7 +88,7 @@ data class FieldConstraint(
     val id: Id? = null,
     val name: Name? = null,
     val purpose: Purpose? = null,
-    val filter: Filter? = null,
+    var filter: Filter? = null,
     val optional: Boolean = false,
     @SerialName("intent_to_retain") val intentToRetain: Boolean? = null,
 ) : java.io.Serializable

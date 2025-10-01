@@ -8,10 +8,10 @@ java = "17"
 kotlinxSerialization = "1.6.1"
 nimbusJoseJwt = "9.37.3"
 ktlint = "0.50.0"
-dependencycheck = "12.1.1"
+dependencycheck = "10.0.3"
 jsonKotlinSchema = "0.47"
 jsonpathkt="2.0.1"
-mavenPublish="0.32.0"
+mavenPublish="0.28.0"
 kover = "0.9.1"
 
 [libraries]
